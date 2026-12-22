@@ -1,0 +1,26 @@
+customer_id,profile_name,id_document_name,nationality,occupation,is_pep,account_age_days,monthly_topup_sgd,countries_last_30d,failed_id_checks
+C001,Tan Wei Ling,Tan Wei Ling,Singapore,Teacher,N,420,800,2,0
+C002,Rahul Menon,Rahul Menon,Singapore,Engineer,N,365,1500,3,0
+C003,Siti Nurhaliza Binte Ahmad,Siti Nurhaliza Binte Ahmad,Singapore,Nurse,N,200,600,1,0
+C004,Victor Drazen,Viktor Drazen,Novaria,Business Owner,N,12,18000,6,1
+C005,Lim Jun Hao,Lim Jun Hao,Singapore,Student,N,90,4500,2,0
+C006,Maria Santos,Maria Santos,Philippines,Domestic Helper,N,300,400,1,0
+C007,Chen Xiao Ming,Chen Xiaoming,China,Sales Manager,N,150,2000,2,0
+C008,Daniel Koh,Daniel Koh,Singapore,Government Minister,Y,500,3000,4,0
+C009,Aisha Rahman,Aisha Rahman,Malaysia,Accountant,N,60,1200,2,0
+C010,James Wong,Jonathan Lee,Singapore,Freelancer,N,5,7000,1,3
+C011,Priya Nair,Priya Nair,India,Software Developer,N,400,2500,3,0
+C012,Kenji Watanabe,Kenji Watanabe,Japan,Chef,N,250,900,2,0
+C013,Elena Petrova,Elena Petrova,Ruritania,Consultant,N,45,9000,7,0
+C014,Ong Bee Hoon,Ong Bee Hoon,Singapore,Retiree,N,800,500,1,0
+C015,Marcus Lim,Marcus Lim,Singapore,Student,N,20,12000,9,2
+C016,Nguyen Thi Lan,Nguyen Thi Lan,Vietnam,Factory Worker,N,180,700,1,0
+C017,Hassan Ali,Hassan Ali,Novaria,Trader,Y,30,25000,5,1
+C018,Sarah Goh,Sarah Goh,Singapore,Marketing Executive,N,330,1800,4,0
+C019,Ravi Kumar,Ravi Kumar,Singapore,Taxi Driver,N,700,600,1,0
+C020,Olivia Brown,Olivia Brown,United Kingdom,Banker,N,100,5000,3,0
+C021,Alex Kurtz,Aleks Kurtz,Germany,Photographer,N,15,3500,6,1
+C022,Wong Mei Fong,Wong Mei Fong,Singapore,Hawker,N,600,300,1,0
+C023,Ivan Morozov,Ivan Morozov,Ruritania,Unemployed,N,8,15000,8,2
+C024,Farah Iskandar,Farah Iskandar,Indonesia,Designer,N,210,1100,2,0
+C025,Benjamin Teo,Benjamin Teo,Singapore,Lawyer,N,450,4000,3,0

@@ -1,0 +1,13 @@
+# Python cache files (created automatically when you run Python)
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Output file created when you run kyc_risk_scorer.py
+risk_results.csv
+
+# Mac system file
+.DS_Store
