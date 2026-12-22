@@ -30,7 +30,7 @@ It uses Python's built-in `difflib.SequenceMatcher`, which gives a similarity sc
 
 ## Try it online
 
-**Live demo:** [add your Streamlit link here]
+**Live demo:** https://kyc-risk-scorer-wz.streamlit.app/
 
 On the website you can:
 - **Check one customer:** pick an example or type your own details and see the score and reasons straight away.
